@@ -1,6 +1,6 @@
 ### <h2>Hello, I'm Syrene 👋</h2>
 
-- 🎨 Solutions Engineer and Freelance Frontend Developer
+- 🎨 Solutions Engineer and Freelance Multimedia Content Creator
 - 💼 View my portfolio: https://shb1383.github.io/
 - 📫 Message me: bartolome.syrenehaber@gmail.com
 
